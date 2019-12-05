@@ -45,26 +45,26 @@ The straightforward way to get your podcast website + RSS feed started is to cop
       * `block` (yes or no within quotations if you’d like to display the podcast in itunes)
       * `categories:` (the value will always be “episodes” but not within quotations)
    * _includes / footer.html controls the text that appears at the footer of the website. In this case, this credited our sponsors, website developer, and the Creative Commons license that identifies what rights people have when using our podcast, accompanying text/images, etc. 
-_includes / header.html controls the title and URLs for the header navigation bar/menu.
-assets / images all image files you want to appear on the website will live in this folder. E.g. logos. Make sure you have a logo that matches Apple’s size and dpi!
-pages / 404tba.html controls the 404 error page that visitors see when something is broken. Customize it to your style 
-pages / about.html controls the About page. Shout-out to all the players and creators.
-transcripts : this folder will hold each episode transcript 
-transcripts / trancript01-time-to-take-notice.md this is the individual episode trancript. Be sure to write this in markdown and to settle on a standard and orderly naming convention for the consecutive transcript files.
-README this will be displayed on the bottom of your main repository page. This is standard good practice for any software or codebase. Generally, this should include text about your project, how the code works, and other useful things you want the vast world of internet users to know about.
-_config.yml holds the website builder, Jekyll Configurations. You’ll need to personalize the website by adding your <code>title</title>, <code>description</code>, <code>url</code>. Keep <code>baseurl</code> as just the quotes.
-The only other section you need to worry about is the <code># Podcast Feed settings</code>. Those fields will feed to podcatchers.
-Index.html this will be important to you if you are building out your website. At the very least, you should update the HTML to be relevant to your show. Check out step 7 source links for more info on how to customize your website.
-podcast.rss this is the bread and butter of your podcast show. Go through the XML code and find places where you can customize it to your show. For example:
-Line 30: <code> <itunes:image href="{{ site.url }}/assets/images/PTP_logo_itunes.png" /> </code> Swap in the png file name of your logo image file
-Lines 31-36: insert your own categories that match Apple’s vocabulary As of Aug. 2019, here are the [available categories](https://9to5mac.com/2019/08/01/apple-podcasts-categories/).
-Line 52: <code> <itunes:image href="{{ site.url }}/assets/images/PTP_logo_itunes.png" /> </code> Again, swap in the png file name of your logo image file
+   * _includes / header.html controls the title and URLs for the header navigation bar/menu.
+   * assets / images all image files you want to appear on the website will live in this folder. E.g. logos. Make sure you have a logo that matches Apple’s size and dpi!
+   * pages / 404tba.html controls the 404 error page that visitors see when something is broken. Customize it to your style 
+   * pages / about.html controls the About page. Shout-out to all the players and creators.
+   * transcripts : this folder will hold each episode transcript 
+   * transcripts / trancript01-time-to-take-notice.md this is the individual episode trancript. Be sure to write this in markdown and to settle on a standard and orderly naming convention for the consecutive transcript files.
+   * README this will be displayed on the bottom of your main repository page. This is standard good practice for any software or codebase. Generally, this should include text about your project, how the code works, and other useful things you want the vast world of internet users to know about.
+   * _config.yml holds the website builder, Jekyll Configurations. You’ll need to personalize the website by adding your `title`, `description`, `url`. Keep `baseurl` as just the quotes.
+      * The only other section you need to worry about is the `# Podcast Feed settings`. Those fields will feed to podcatchers.
+   * Index.html this will be important to you if you are building out your website. At the very least, you should update the HTML to be relevant to your show. Check out step 7 source links for more info on how to customize your website.
+   * podcast.rss this is the bread and butter of your podcast show. Go through the XML code and find places where you can customize it to your show. For example:
+      * Line 30: `<itunes:image href="{{ site.url }}/assets/images/PTP_logo_itunes.png" />` Swap in the png file name of your logo image file
+      * Lines 31-36: insert your own categories that match Apple’s vocabulary As of Aug. 2019, here are the [available categories](https://9to5mac.com/2019/08/01/apple-podcasts-categories/).
+      * Line 52: `<itunes:image href="{{ site.url }}/assets/images/PTP_logo_itunes.png" />` Again, swap in the png file name of your logo image file
 
-Don’t forget to 
-test your RSS before submitting to podcatchers : [Podbase](https://podba.se/validate/)
-submit your new RSS to your original podcast hosting platform for a 301 Redirect so that you don’t lose listeners!
+Don’t forget to
+   * test your RSS before submitting to podcatchers : [Podbase](https://podba.se/validate/)
+   * submit your new RSS to your original podcast hosting platform for a 301 Redirect so that you don’t lose listeners!
 
 Thank you to these awesome articles that guided us on making our own RSS feed:
-[How to Host Podcast MP3 on Archive.org](https://9to5mac.com/2019/08/01/apple-podcasts-categories/)
-[Podcasting with Jekyll in 4 Steps](https://dyscribe.com/en/podcasting/podcasting-with-jekyll-in-4-steps.html)
-[RSS Feeds and Jekyll Configuring RSS Feed and implementing into Jekyll](https://www.johnvincent.io/jekyll/rss-feed-with-jekyll/)
+   * [How to Host Podcast MP3 on Archive.org](https://9to5mac.com/2019/08/01/apple-podcasts-categories/)
+   * [Podcasting with Jekyll in 4 Steps](https://dyscribe.com/en/podcasting/podcasting-with-jekyll-in-4-steps.html)
+   * [RSS Feeds and Jekyll Configuring RSS Feed and implementing into Jekyll](https://www.johnvincent.io/jekyll/rss-feed-with-jekyll/)
