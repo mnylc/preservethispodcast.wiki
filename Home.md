@@ -16,11 +16,11 @@ The straightforward way to get your podcast website + RSS feed started is to cop
 5. Click the green button, “Create repository from template”
 6. You’ll be redirected to the main back end editing page of your repository. Now it’s time to customize/manage your website. 
 7. If you already have a website, skip to Step 8. For those who want to build out your own show/organization website, here are some helpful introductory resources on how GitHub Pages works. You can customize this site to reflect your own website through  the files that correspond to specific sections/pages of the site. Our own website was built following these types of 
-Creating and Hosting a Personal Site on GitHub by Jonathan McGlone
-GitHub Pages official site
-How to effortlessly create a website for free with GitHub Pages (even if you don’t know what you’re doing) by Anne Bonner
-Liquid template for design
-CSS documentation
+   * [Creating and Hosting a Personal Site on GitHub](http://jmcglone.com/guides/github-pages/) by Jonathan McGlone
+   * [GitHub Pages](https://pages.github.com/) official site
+   * [How to effortlessly create a website for free with GitHub Pages (even if you don’t know what you’re doing)](https://towardsdatascience.com/how-to-create-a-free-github-pages-website-53743d7524e1) by Anne Bonner
+   * [Liquid template](https://shopify.github.io/liquid/) for design
+   * [CSS documentation](https://bulma.io/documentation/)
 Delete all of the Preserve This Podcast copy and replace the text and images with your own brand and copy. You can customize website pages by updating these files:
 _data / content.yml controls text and links displayed on the homepage/front end, including:
 Google Analytics
