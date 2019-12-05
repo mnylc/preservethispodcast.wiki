@@ -21,30 +21,30 @@ The straightforward way to get your podcast website + RSS feed started is to cop
    * [How to effortlessly create a website for free with GitHub Pages (even if you don’t know what you’re doing)](https://towardsdatascience.com/how-to-create-a-free-github-pages-website-53743d7524e1) by Anne Bonner
    * [Liquid template](https://shopify.github.io/liquid/) for design
    * [CSS documentation](https://bulma.io/documentation/)
-Delete all of the Preserve This Podcast copy and replace the text and images with your own brand and copy. You can customize website pages by updating these files:
-_data / content.yml controls text and links displayed on the homepage/front end, including:
-Google Analytics
-URLs for buttons throughout the sections of the website
-URLs to subscribe to each podcatchers
-Individual episode title
-URL to RSS streaming and downloadable audio from podcast hosting platform
-URL to each exercise in zine page corresponding to each episode
-URL to each episode transcript
-Metadata to upcoming events
-Metadata to past events
-_episodes includes individual markdown files per episode. This will hold metadata for the RSS feed to loop through. Each episode will have its own markdown file. Each of these fields need to have valid metadata in order to be accepted into Apple Podcasts, as of September 2019:
-<code>layout: post</code> (this will always be “post”)
-<code>title:</code> (the value must be in quotations)
-<code>file:</code> (this is the URL to the MP3 file from Internet Archive. [Directions on getting mp3 file URL] (https://turbofuture.com/internet/How-to-Host-Podcast-Audio-on-Archiveorg))
-<code>file_itunes:</code> (this is the URL to the MP3 file that will be sent to Apple Podcasts)
-<code>excerpt:</code> (this is the show notes)
-<code>summary</code> (show notes again)
-<code>duration</code> (audio length in minutes within quotations)
-<code>length</code> (file size in bytes within quotations)
-<code>explicit</code> (yes or no within quotations if there is explicit language)
-<code>block</code> (yes or no within quotations if you’d like to display the podcast in itunes)
-<code>categories:</code> (the value will always be “episodes” but not within quotations)
-_includes / footer.html controls the text that appears at the footer of the website. In this case, this credited our sponsors, website developer, and the Creative Commons license that identifies what rights people have when using our podcast, accompanying text/images, etc. 
+8. Delete all of the Preserve This Podcast copy and replace the text and images with your own brand and copy. You can customize website pages by updating these files:
+   * _data / content.yml controls text and links displayed on the homepage/front end, including:
+      * Google Analytics
+      * URLs for buttons throughout the sections of the website
+      * URLs to subscribe to each podcatchers
+      * Individual episode title
+      * URL to RSS streaming and downloadable audio from podcast hosting platform
+      * URL to each exercise in zine page corresponding to each episode
+      * URL to each episode transcript
+      * Metadata to upcoming events
+      * Metadata to past events
+   * _episodes includes individual markdown files per episode. This will hold metadata for the RSS feed to loop through. Each episode will have its own markdown file. Each of these fields need to have valid metadata in order to be accepted into Apple Podcasts, as of September 2019:
+      * `layout: post` (this will always be “post”)
+      * `title:` (the value must be in quotations)
+      * `file:` (this is the URL to the MP3 file from Internet Archive. [Directions on getting mp3 file URL] (https://turbofuture.com/internet/How-to-Host-Podcast-Audio-on-Archiveorg))
+      * `file_itunes:` (this is the URL to the MP3 file that will be sent to Apple Podcasts)
+      * `excerpt:` (this is the show notes)
+      * `summary` (show notes again)
+      * `duration` (audio length in minutes within quotations)
+      * `length` (file size in bytes within quotations)
+      * `explicit` (yes or no within quotations if there is explicit language)
+      * `block` (yes or no within quotations if you’d like to display the podcast in itunes)
+      * `categories:` (the value will always be “episodes” but not within quotations)
+   * _includes / footer.html controls the text that appears at the footer of the website. In this case, this credited our sponsors, website developer, and the Creative Commons license that identifies what rights people have when using our podcast, accompanying text/images, etc. 
 _includes / header.html controls the title and URLs for the header navigation bar/menu.
 assets / images all image files you want to appear on the website will live in this folder. E.g. logos. Make sure you have a logo that matches Apple’s size and dpi!
 pages / 404tba.html controls the 404 error page that visitors see when something is broken. Customize it to your style 
